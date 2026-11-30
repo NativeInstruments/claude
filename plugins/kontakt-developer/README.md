@@ -49,3 +49,15 @@ Triggers when you build, edit or debug a Kontakt instrument UI, work on an `.nki
 `komplete_scripts` folder, or mention KSP / Kontakt Controls.
 
 It loads `komplete-script:language` first for the language itself.
+
+### `ksp`
+
+The KSP (Kontakt Script Processor) language: syntax, variables, callbacks, control flow and
+the built-in commands, variables and constants, condensed from the official
+[KSP Reference Manual](https://docs.native-instruments.com/online-guides/ksp-manual/en/), plus runtime behaviour the manual leaves out (edge cases, execution model,
+performance). Topic references (events, UI, engine parameters, zones, files/MIDI/MIR,
+multi script, runtime, debugging, updating a released instrument, NKS2) load on demand. Commands
+and constants carry `[x.y+]` tags for the Kontakt version that added them.
+
+Triggers when you write, edit, review or debug KSP code, plan an update to a released
+instrument, or mention Kontakt scripting.

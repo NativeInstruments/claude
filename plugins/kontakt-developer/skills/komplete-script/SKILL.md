@@ -92,7 +92,8 @@ end on
 ```
 
 KSP connections are fixed at load time, so **declare them globally**, never inside a
-component. Details and per-control classes: `references/kontakt-package.md`; the full binding
+component. To write or change the KSP side itself, load the `kontakt-developer:ksp`
+skill. Details and per-control classes: `references/kontakt-package.md`; the full binding
 pattern: `references/kontakt-integration.md`.
 
 ## Development loop (Kontakt MCP server)
