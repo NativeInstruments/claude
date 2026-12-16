@@ -1,0 +1,41 @@
+// A small Cmajor patch: an arpeggio of plucked, detuned saw voices through a moving low-pass filter.
+processor Pad
+{
+    output stream float<2> out;
+
+    let notes = int[8] (57, 60, 64, 69, 72, 69, 64, 60);
+    let stepFrames = int (processor.frequency * 0.18);
+
+    float noteToHz (int note)   { return 440.0f * pow (2.0f, (float (note) - 69.0f) / 12.0f); }
+
+    void main()
+    {
+        float phase1, phase2, env, cutoffPhase, lp1, lp2;
+        int step, counter;
+
+        loop
+        {
+            if (--counter <= 0)
+            {
+                counter = stepFrames;
+                step = (step + 1) % 8;
+                env = 1.0f;
+            }
+
+            let hz = noteToHz (notes.at (step));
+            phase1 = fmod (phase1 + float (hz / processor.frequency), 1.0f);
+            phase2 = fmod (phase2 + float (hz * 1.006f / processor.frequency), 1.0f);
+            let saw = (phase1 * 2.0f - 1.0f) + (phase2 * 2.0f - 1.0f);
+
+            cutoffPhase = fmod (cutoffPhase + float (0.15 / processor.frequency), 1.0f);
+            let cutoff = 0.02f + 0.08f * (0.5f + 0.5f * sin (cutoffPhase * float (twoPi)));
+            lp1 += cutoff * (saw - lp1);
+            lp2 += cutoff * (lp1 - lp2);
+
+            env *= 0.99985f;
+            let v = lp2 * env * 0.25f;
+            out <- float<2> (v * (0.6f + 0.4f * phase2), v * (1.0f - 0.4f * phase2));
+            advance();
+        }
+    }
+}

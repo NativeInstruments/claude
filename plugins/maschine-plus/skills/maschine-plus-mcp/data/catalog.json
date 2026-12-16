@@ -1,0 +1,3573 @@
+[
+ {
+  "title": "Amplified Funk",
+  "upid": "ee645ee9-95a5-4247-95ae-f7f088a0fe7c",
+  "url": "https://www.native-instruments.com/products/amplified-funk",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "funk",
+   "soul",
+   "g-funk"
+  ],
+  "moods": [
+   "groovy",
+   "warm",
+   "retro",
+   "playful"
+  ],
+  "atmosphere": "Live funk grooves with vintage keys, guitar and bass licks, plus a modern electronic edge, mostly around 90-110 BPM.",
+  "best_for": "funk and soul loops, live bass and guitar licks, vintage keys",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   89.0,
+   90.7,
+   101.0,
+   104.0,
+   110.0
+  ]
+ },
+ {
+  "title": "Anima Ascent",
+  "upid": "89f8dcb3-ba4f-4b1a-9c73-1338074eb2aa",
+  "url": "https://www.native-instruments.com/products/anima-ascent",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "pop",
+   "trap",
+   "r&b",
+   "indie"
+  ],
+  "moods": [
+   "futuristic",
+   "moody",
+   "retro",
+   "playful"
+  ],
+  "atmosphere": "Left-field pop with punchy trap and R&B percussion under vintage synths and emotive guitars.",
+  "best_for": "underground-leaning pop with trap drums and vintage synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   76.0,
+   87.0,
+   120.0,
+   130.0,
+   141.0,
+   148.0,
+   150.0
+  ]
+ },
+ {
+  "title": "Aquarius Earth",
+  "upid": "eac71fa1-b86f-45db-b9ff-aee2e08b2a44",
+  "url": "https://www.native-instruments.com/products/aquarius-earth",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "neo-soul",
+   "soul",
+   "funk",
+   "boom bap"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "nostalgic",
+   "organic"
+  ],
+  "atmosphere": "Laid-back, earthy late-90s soul with a slightly psychedelic edge, built on live bass, analog synths and hip-hop drums.",
+  "best_for": "late-90s neo-soul grooves, live basslines and hip-hop percussion",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   81.0,
+   83.0,
+   85.0,
+   87.0,
+   88.0,
+   88.5,
+   139.0,
+   150.0,
+   155.0
+  ]
+ },
+ {
+  "title": "Arcane Attic",
+  "upid": "9209d28a-9735-4b4d-a9fd-68edecf92063",
+  "url": "https://www.native-instruments.com/products/arcane-attic",
+  "genres": [
+   "Electronica / Experimental"
+  ],
+  "styles": [
+   "experimental",
+   "glitch",
+   "cinematic"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "aggressive",
+   "eerie"
+  ],
+  "atmosphere": "Hard, crunchy and percussive, built from rugged field recordings and metallic impacts rather than conventional drum samples.",
+  "best_for": "unconventional percussion built from field recordings and impacts",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   90.0,
+   100.0,
+   115.0,
+   120.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Astral Flutter",
+  "upid": "5e003c1f-08ec-4a2b-89f7-839e510dca38",
+  "url": "https://www.native-instruments.com/products/astral-flutter",
+  "genres": [
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "future bass",
+   "boom bap",
+   "experimental"
+  ],
+  "moods": [
+   "futuristic",
+   "dreamy",
+   "moody",
+   "energetic"
+  ],
+  "atmosphere": "Off-kilter, syncopated hip hop beats with heavy bass and spacey, atmospheric chords.",
+  "best_for": "experimental hip hop beats with spacey chords and heavy bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   85.0,
+   86.0,
+   87.0,
+   95.0,
+   97.0,
+   100.0,
+   115.0,
+   126.0,
+   139.0
+  ]
+ },
+ {
+  "title": "Backyard Jams",
+  "upid": "3a4166ad-8012-4f2d-9dd2-64f79e501c91",
+  "url": "https://www.native-instruments.com/products/backyard-jams",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "west coast hip hop",
+   "funk",
+   "soul",
+   "nu-disco"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "playful",
+   "retro"
+  ],
+  "atmosphere": "Sunny, loose beats mixing West Coast hip hop with funk and soul and a forward-looking edge.",
+  "best_for": "sunny funk-soul beats with live guitar, bass and vintage synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   82.0,
+   85.0,
+   86.0,
+   90.0,
+   92.0,
+   100.0,
+   105.0,
+   106.0
+  ]
+ },
+ {
+  "title": "Basement Era",
+  "upid": "076de57a-3cd6-4a3a-b7af-21736afeda93",
+  "url": "https://www.native-instruments.com/products/basement-era",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "jazz",
+   "lo-fi hip hop"
+  ],
+  "moods": [
+   "gritty",
+   "nostalgic",
+   "warm",
+   "moody"
+  ],
+  "atmosphere": "Dusty East Coast boom bap with vinyl-textured drums, jazzy interludes and low, booming bass.",
+  "best_for": "dusty 90s boom bap drums and jazzy keys",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   87.0,
+   92.0,
+   93.0,
+   95.0,
+   96.0
+  ]
+ },
+ {
+  "title": "Bazzazian",
+  "upid": "773cfdac-c313-4c71-8b3e-510c21a129ee",
+  "url": "https://www.native-instruments.com/products/artist-expansion-bazzazian",
+  "genres": [
+   "Other"
+  ],
+  "styles": [
+   "boom bap",
+   "experimental",
+   "downtempo"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "lush",
+   "dark"
+  ],
+  "atmosphere": "Tape-saturated, high-contrast sound where crushed drums sit against lush analog synths.",
+  "best_for": "destructive tape-saturated drums and lush hardware synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   67.0,
+   84.0,
+   93.8,
+   109.0,
+   120.0,
+   124.0,
+   127.8,
+   130.0,
+   133.0,
+   160.0
+  ]
+ },
+ {
+  "title": "Black Arc",
+  "upid": "f232c127-eca5-44b1-ac1d-926cb1b3b0a1",
+  "url": "https://www.native-instruments.com/products/black-arc",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "reggae",
+   "dub",
+   "dancehall",
+   "dubstep"
+  ],
+  "moods": [
+   "groovy",
+   "warm",
+   "hypnotic",
+   "organic"
+  ],
+  "atmosphere": "Laid-back, bottom-heavy reggae and dub riddims with off-beat accents, updated with a modern electronic edge.",
+  "best_for": "reggae and dub riddims with heavy basslines",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   70.0,
+   80.0,
+   130.0,
+   138.0,
+   140.0,
+   160.0
+  ]
+ },
+ {
+  "title": "Body Mechanik",
+  "upid": "075b98fe-1df1-4d52-b547-7130d0bd459c",
+  "url": "https://www.native-instruments.com/products/body-mechanik",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "techno",
+   "experimental"
+  ],
+  "moods": [
+   "dark",
+   "aggressive",
+   "gritty",
+   "futuristic"
+  ],
+  "atmosphere": "Cold, hard and mechanical, with distorted synths and metallic percussion at techno-range tempos.",
+  "best_for": "EBM and industrial techno sounds, distorted synths and metallic hits",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   121.0,
+   128.0,
+   152.0
+  ]
+ },
+ {
+  "title": "Borough Chops",
+  "upid": "2906f13e-02d2-42e2-ada2-fcdbfcb0e624",
+  "url": "https://www.native-instruments.com/products/borough-chops",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "jazz",
+   "soul"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "nostalgic",
+   "groovy"
+  ],
+  "atmosphere": "Hard-hitting, dusty golden-era New York hip hop with shuffling kicks and cracking snares.",
+  "best_for": "90s East Coast boom bap drums, horns and stacked chords",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   82.0,
+   88.0,
+   89.0,
+   91.0,
+   93.0,
+   95.0,
+   95.7,
+   97.0
+  ]
+ },
+ {
+  "title": "Brass n Bounce",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/brass-n-bounce",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "funk",
+   "jazz",
+   "world"
+  ],
+  "moods": [
+   "energetic",
+   "playful",
+   "groovy",
+   "organic"
+  ],
+  "atmosphere": "High-energy New Orleans street-parade feel driven by live horns and Second Line rhythms.",
+  "best_for": "live brass loops and New Orleans bounce percussion",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Bumpin Flava",
+  "upid": "b9a64ad5-e3c8-4171-b6f8-ac1a5caa155a",
+  "url": "https://www.native-instruments.com/products/bumpin-flava",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "uk garage",
+   "house",
+   "deep house"
+  ],
+  "moods": [
+   "groovy",
+   "warm",
+   "energetic",
+   "playful"
+  ],
+  "atmosphere": "Skippy, shuffling UK garage with silky synths, vocal cuts and groovy low-end, from deep and soulful to peak-time.",
+  "best_for": "UK garage drums, bass and vocal chops at around 130 BPM",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   123.0,
+   127.0,
+   128.0,
+   130.0,
+   133.0,
+   134.0,
+   135.0,
+   136.0
+  ]
+ },
+ {
+  "title": "Burnt Hues",
+  "upid": "2ba42aa5-f927-4904-a345-2295aefe229f",
+  "url": "https://www.native-instruments.com/products/burnt-hues",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "west coast hip hop",
+   "boom bap",
+   "soul"
+  ],
+  "moods": [
+   "gritty",
+   "nostalgic",
+   "warm",
+   "raw"
+  ],
+  "atmosphere": "Loose, sample-heavy and dusty, like chopped vinyl run through old gear.",
+  "best_for": "chopped underground West Coast hip hop samples and loops",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   79.0,
+   83.0,
+   88.0,
+   90.0,
+   92.0,
+   149.0,
+   164.0
+  ]
+ },
+ {
+  "title": "Byte Riot",
+  "upid": "8af57a92-43ad-4452-b113-88ec2d0b0303",
+  "url": "https://www.native-instruments.com/products/byte-riot",
+  "genres": [
+   "Electronica / Experimental",
+   "Hip Hop / R&B",
+   "Indie / Pop",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "experimental",
+   "glitch"
+  ],
+  "moods": [
+   "retro",
+   "playful",
+   "futuristic",
+   "energetic"
+  ],
+  "atmosphere": "Crunchy, bright 8-bit sound from game consoles and old computers, bent and distorted.",
+  "best_for": "chiptune and circuit-bent 8-bit drums, leads and noises",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   72.0,
+   89.0,
+   90.0,
+   120.0,
+   123.0,
+   128.0,
+   130.0,
+   133.2,
+   134.0,
+   138.3
+  ]
+ },
+ {
+  "title": "Carbon Decay",
+  "upid": "85feb375-3e51-4d94-98d7-f864cb8c2e23",
+  "url": "https://www.native-instruments.com/products/carbon-decay",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "experimental"
+  ],
+  "moods": [
+   "dark",
+   "aggressive",
+   "gritty",
+   "raw"
+  ],
+  "atmosphere": "Harsh, turbulent industrial techno with pounding drums and angular synths.",
+  "best_for": "industrial techno drums and angular, abrasive synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   128.0,
+   131.0,
+   133.0
+  ]
+ },
+ {
+  "title": "Caribbean Current",
+  "upid": "90bf537b-cf87-41b7-97cb-39fda45bcd7e",
+  "url": "https://www.native-instruments.com/products/caribbean-current",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "dancehall",
+   "reggaeton",
+   "dub",
+   "latin"
+  ],
+  "moods": [
+   "energetic",
+   "playful",
+   "groovy",
+   "uplifting"
+  ],
+  "atmosphere": "Syncopated, club-ready Caribbean rhythms with a tropical, rhythmic push.",
+  "best_for": "dancehall, reggaeton and moombahton rhythms for club tracks",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   90.0,
+   105.0,
+   110.0,
+   111.0,
+   118.0,
+   133.0,
+   142.0,
+   150.0
+  ]
+ },
+ {
+  "title": "Cavern Floor",
+  "upid": "564d736a-f016-4010-8703-3ad7ea93ad1c",
+  "url": "https://www.native-instruments.com/products/cavern-floor",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno"
+  ],
+  "moods": [
+   "dark",
+   "hypnotic",
+   "gritty",
+   "futuristic"
+  ],
+  "atmosphere": "Dark, brooding club techno with big kicks, piercing hats and angular synth lines at 123-130 BPM.",
+  "best_for": "dark modern techno kicks, hats and sharp synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   123.0,
+   124.0,
+   125.0,
+   126.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Certified Gold",
+  "upid": "8c5f1451-d802-42e2-8eaf-696f54be5f6a",
+  "url": "https://www.native-instruments.com/products/certified-gold",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "trap",
+   "pop",
+   "west coast hip hop"
+  ],
+  "moods": [
+   "aggressive",
+   "futuristic",
+   "energetic",
+   "lush"
+  ],
+  "atmosphere": "Polished modern trap with heavy bass, slapping drums and bright, catchy synth hooks.",
+  "best_for": "modern chart-style trap drums, heavy bass and hook synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   125.0,
+   128.0,
+   130.0,
+   132.0,
+   133.0,
+   152.0,
+   152.5,
+   158.9,
+   176.0
+  ]
+ },
+ {
+  "title": "Circuit Halo",
+  "upid": "5cdff194-b71e-4799-880f-bf8d6708e376",
+  "url": "https://www.native-instruments.com/products/circuit-halo",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "idm",
+   "electro",
+   "techno"
+  ],
+  "moods": [
+   "retro",
+   "futuristic",
+   "hypnotic",
+   "gritty"
+  ],
+  "atmosphere": "Cerebral electronica with grainy, glitched textures from vintage drum machines and multi-sampled analog synths.",
+  "best_for": "vintage-machine electronica and glitchy intricate beats",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   104.0,
+   120.0,
+   122.0,
+   125.0,
+   127.0,
+   132.0
+  ]
+ },
+ {
+  "title": "Conant Gardens",
+  "upid": "e610c315-07e8-477d-8aab-857b186dc1ea",
+  "url": "https://www.native-instruments.com/products/conant-gardens",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "soul",
+   "funk",
+   "jazz"
+  ],
+  "moods": [
+   "warm",
+   "nostalgic",
+   "groovy",
+   "organic"
+  ],
+  "atmosphere": "Deep, smoky and soulful Detroit hip hop with a loose funk and jazz swing.",
+  "best_for": "soulful Detroit-style hip hop beats with funk and jazz flavor",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   89.0,
+   94.8,
+   95.0,
+   97.0,
+   97.8
+  ]
+ },
+ {
+  "title": "Concrete Sun",
+  "upid": "8a945920-16da-47f2-9b57-8852ebacbe5a",
+  "url": "https://www.native-instruments.com/products/concrete-sun",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "world"
+  ],
+  "moods": [
+   "nostalgic",
+   "organic",
+   "playful",
+   "moody"
+  ],
+  "atmosphere": "90s-flavored hip hop colored by traditional Japanese instruments, with mystical synths and rhythmic drums.",
+  "best_for": "hip hop with taiko, koto and shamisen sounds",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   82.0,
+   86.0,
+   92.0,
+   98.0,
+   128.0,
+   135.0,
+   137.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Crate Cuts",
+  "upid": "2207a91a-c61a-4b05-96a4-b942138f3d58",
+  "url": "https://www.native-instruments.com/products/crate-cuts",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "lo-fi hip hop",
+   "soul",
+   "jazz"
+  ],
+  "moods": [
+   "nostalgic",
+   "warm",
+   "chill",
+   "gritty"
+  ],
+  "atmosphere": "Loose, vinyl-flavoured downtempo hip hop with smooth analog tone and a Dilla-era sample feel.",
+  "best_for": "dusty sampled soul and jazz chops for downtempo beats",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   75.0,
+   80.0,
+   81.0,
+   83.0,
+   85.0,
+   88.0,
+   91.0,
+   95.0
+  ]
+ },
+ {
+  "title": "Crystal Daggers",
+  "upid": "07ccfadd-4e0b-434b-af6b-43479a10608a",
+  "url": "https://www.native-instruments.com/products/crystal-daggers",
+  "genres": [
+   "EDM",
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "future bass",
+   "edm",
+   "trap"
+  ],
+  "moods": [
+   "futuristic",
+   "energetic",
+   "lush",
+   "uplifting"
+  ],
+  "atmosphere": "Polished crossover electronica where hip hop beats meet sharp basses and shimmering synths.",
+  "best_for": "hip-hop-meets-electronic beats with big basses and shiny synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   90.0,
+   110.0,
+   120.0,
+   124.0,
+   125.0,
+   130.0,
+   140.0,
+   150.0,
+   155.0
+  ]
+ },
+ {
+  "title": "Dark Pressure",
+  "upid": "02d819ac-f147-41ff-9ce0-62cef041e297",
+  "url": "https://www.native-instruments.com/products/dark-pressure",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "tech house",
+   "minimal"
+  ],
+  "moods": [
+   "dark",
+   "hypnotic",
+   "aggressive",
+   "raw"
+  ],
+  "atmosphere": "Tough, sub-heavy underground club music with punchy kicks and sharp, crisp percussion.",
+  "best_for": "punchy techno and tech house drums and percussion",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   121.0
+  ]
+ },
+ {
+  "title": "Decoded Forms",
+  "upid": "aa857fb1-bd33-4e3b-a66a-6c8c451d492a",
+  "url": "https://www.native-instruments.com/products/decoded-forms",
+  "genres": [
+   "Electronica / Experimental",
+   "Future Bass"
+  ],
+  "styles": [
+   "jungle",
+   "breakbeat",
+   "drum & bass",
+   "idm"
+  ],
+  "moods": [
+   "energetic",
+   "futuristic",
+   "dreamy",
+   "gritty"
+  ],
+  "atmosphere": "Chopped breaks and crisp snares under spacey pads, from half-time 85 BPM to 170-plus BPM.",
+  "best_for": "chopped breakbeats and post-jungle drum kits",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   85.0,
+   140.0,
+   160.0,
+   162.0,
+   170.0,
+   177.0
+  ]
+ },
+ {
+  "title": "Deep Matter",
+  "upid": "00837220-a6e0-4a39-a999-dba8ff396241",
+  "url": "https://www.native-instruments.com/products/deep-matter",
+  "genres": [
+   "EDM",
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "minimal",
+   "house"
+  ],
+  "moods": [
+   "hypnotic",
+   "dark",
+   "moody",
+   "futuristic"
+  ],
+  "atmosphere": "Cold, atmospheric Berlin techno with sparse percussion and pulsing synths at a steady, driving tempo.",
+  "best_for": "Berlin melodic techno percussion and atmospheric textures",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   118.0,
+   119.0,
+   120.0,
+   122.0,
+   124.0
+  ]
+ },
+ {
+  "title": "District Xeo",
+  "upid": "2cf589a9-cabc-4744-b81d-ab68ef52aa8f",
+  "url": "https://www.native-instruments.com/products/district-xeo",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "techno"
+  ],
+  "moods": [
+   "futuristic",
+   "dark",
+   "eerie",
+   "raw"
+  ],
+  "atmosphere": "Cold, neon-lit dystopian electro with aquatic synths and spacey pads.",
+  "best_for": "underground electro drums and spacey, watery synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   125.0,
+   128.0,
+   129.0,
+   130.0,
+   131.0,
+   133.0
+  ]
+ },
+ {
+  "title": "DJ Khalil",
+  "upid": "389ebe52-8bf3-4132-9270-c11fcaa849b9",
+  "url": "https://www.native-instruments.com/products/artist-expansion-dj-khalil",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "west coast hip hop",
+   "boom bap",
+   "funk",
+   "soul"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "raw",
+   "nostalgic"
+  ],
+  "atmosphere": "Understated LA hip hop built on funk-tinged loops and careful, expressive drums.",
+  "best_for": "West Coast hip hop kits with funk and soul melodic loops",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   79.0,
+   142.0,
+   150.0,
+   151.0,
+   156.0
+  ]
+ },
+ {
+  "title": "Drift Theory",
+  "upid": "2bd2026d-e33f-45bb-bc4b-c75a65232017",
+  "url": "https://www.native-instruments.com/products/drift-theory",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "lo-fi hip hop",
+   "boom bap",
+   "experimental"
+  ],
+  "moods": [
+   "chill",
+   "gritty",
+   "nostalgic",
+   "dreamy"
+  ],
+  "atmosphere": "Saturated, cassette-worn lo-fi hip hop with swing and an experimental edge.",
+  "best_for": "gritty lo-fi hip hop beats with cassette character",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   67.0,
+   77.0,
+   81.0,
+   82.0,
+   83.0,
+   84.5,
+   86.0,
+   160.0
+  ]
+ },
+ {
+  "title": "Drop Squad",
+  "upid": "cb6a2846-1878-4088-a738-9a633b3e78a5",
+  "url": "https://www.native-instruments.com/products/drop-squad",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "dubstep",
+   "grime",
+   "future bass"
+  ],
+  "moods": [
+   "aggressive",
+   "dark",
+   "energetic",
+   "futuristic"
+  ],
+  "atmosphere": "Heavy, bass-driven and punchy, balancing aggressive wobbles with deep atmospheric sounds.",
+  "best_for": "dubstep wobbles, deep bass presets and hard drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   124.0,
+   140.0,
+   142.0,
+   170.0
+  ]
+ },
+ {
+  "title": "Drum State",
+  "upid": "35591ffe-9a21-493b-b6ee-78d8deb8a43b",
+  "url": "https://www.native-instruments.com/products/drum-state",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "house",
+   "techno",
+   "electro",
+   "pop"
+  ],
+  "moods": [
+   "energetic",
+   "retro",
+   "groovy",
+   "raw"
+  ],
+  "atmosphere": "Punchy classic drum machine sound in flexible kits and patterns that fit many styles.",
+  "best_for": "classic drum machine kits and patterns for any genre",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   93.0,
+   120.0,
+   125.0,
+   127.0,
+   129.0,
+   131.0,
+   132.0,
+   136.0,
+   138.0,
+   153.0
+  ]
+ },
+ {
+  "title": "Echo Versions",
+  "upid": "d90f66ed-a972-4289-8270-699b15c456b4",
+  "url": "https://www.native-instruments.com/products/echo-versions",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "dub",
+   "trip hop",
+   "downtempo"
+  ],
+  "moods": [
+   "chill",
+   "hypnotic",
+   "warm",
+   "dreamy"
+  ],
+  "atmosphere": "Reverb- and delay-soaked dub with deep subs and skanking guitars, bending toward trip hop and house.",
+  "best_for": "modern dub drums, deep subs and echoing textures",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   116.0,
+   118.0,
+   120.0,
+   122.0,
+   127.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Elastic Thump",
+  "upid": "2886d8e3-8677-49d3-9bb5-9b0cc34e590b",
+  "url": "https://www.native-instruments.com/products/elastic-thump",
+  "genres": [
+   "Hip Hop / R&B",
+   "Techno / House"
+  ],
+  "styles": [
+   "funk",
+   "r&b",
+   "house",
+   "nu-disco"
+  ],
+  "moods": [
+   "groovy",
+   "uplifting",
+   "playful",
+   "energetic"
+  ],
+  "atmosphere": "Bright, bouncy future funk that joins 90s R&B and 80s funk feel with uptempo house energy.",
+  "best_for": "future funk and house-leaning R&B grooves with smooth bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   108.0,
+   117.5,
+   118.7,
+   123.0,
+   124.0,
+   128.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Electric Touch",
+  "upid": "ad5bf1ac-225d-48dc-a56e-4e5322c89b6d",
+  "url": "https://www.native-instruments.com/products/electric-touch",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "r&b",
+   "trap",
+   "pop"
+  ],
+  "moods": [
+   "sensual",
+   "warm",
+   "groovy",
+   "lush"
+  ],
+  "atmosphere": "Smooth guitar hooks and velvety chords over hard trap drums and distorted 808-style bass.",
+  "best_for": "guitar-led R&B and pop over trap drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   77.3,
+   96.0,
+   120.0,
+   126.0,
+   129.3,
+   141.0,
+   143.0,
+   145.0
+  ]
+ },
+ {
+  "title": "Electric Vice",
+  "upid": "6a66ad62-dfaf-47da-b17f-4b941dca677f",
+  "url": "https://www.native-instruments.com/products/electric-vice",
+  "genres": [
+   "EDM",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro house",
+   "edm",
+   "big room"
+  ],
+  "moods": [
+   "aggressive",
+   "energetic",
+   "gritty",
+   "futuristic"
+  ],
+  "atmosphere": "Aggressive, glitchy club electro house with stabbing basses and acidic leads.",
+  "best_for": "electro house and complextro basses, leads and club drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   128.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Faded Reels",
+  "upid": "ca4d20aa-2718-4597-bb0f-4955d9b77e27",
+  "url": "https://www.native-instruments.com/products/faded-reels",
+  "genres": [
+   "Electronica / Experimental",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "lo-fi hip hop",
+   "chillwave",
+   "downtempo"
+  ],
+  "moods": [
+   "chill",
+   "nostalgic",
+   "dreamy",
+   "warm"
+  ],
+  "atmosphere": "Hazy bedroom mixtape sound with dusty drums, pastel textures and tape-worn keys.",
+  "best_for": "hazy lo-fi beats with tape-saturated keys and dusty drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   82.0,
+   83.0,
+   85.0,
+   86.5,
+   93.3,
+   131.0,
+   143.0
+  ]
+ },
+ {
+  "title": "Free Form",
+  "upid": "cc96cc83-3f0f-4c3f-a4b3-ab3f1e78d62c",
+  "url": "https://www.native-instruments.com/products/free-form",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "jazz",
+   "boom bap",
+   "soul"
+  ],
+  "moods": [
+   "warm",
+   "nostalgic",
+   "organic",
+   "groovy"
+  ],
+  "atmosphere": "Free-flowing, vintage-sounding jazz with swing, blue notes and a hip hop sampling feel.",
+  "best_for": "jazz samples and drums for sample-based hip hop",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   82.0,
+   85.0,
+   87.0,
+   88.0,
+   89.0,
+   97.0,
+   143.0,
+   169.0
+  ]
+ },
+ {
+  "title": "Global Shake",
+  "upid": "efff51ac-cdaa-4cf3-b754-6db0cbb881b1",
+  "url": "https://www.native-instruments.com/products/global-shake",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "afrobeats",
+   "amapiano",
+   "world",
+   "dancehall"
+  ],
+  "moods": [
+   "energetic",
+   "groovy",
+   "uplifting",
+   "organic"
+  ],
+  "atmosphere": "Bouncing club rhythms from across Africa and its diaspora, mostly 98-130 BPM.",
+  "best_for": "contemporary African club rhythms and percussion",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   98.0,
+   104.0,
+   105.0,
+   109.0,
+   113.0,
+   115.0,
+   123.0,
+   128.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Golden Kingdom",
+  "upid": "dde952dd-f6f4-4728-82f1-6decfe0ee181",
+  "url": "https://www.native-instruments.com/products/golden-kingdom",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "trap",
+   "west coast hip hop",
+   "boom bap"
+  ],
+  "moods": [
+   "dark",
+   "gritty",
+   "epic",
+   "aggressive"
+  ],
+  "atmosphere": "Big, overdriven mainstream hip hop with dark, grungy synths and heavy drums.",
+  "best_for": "stadium-sized modern hip hop drums and grungy synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   74.0,
+   82.0,
+   84.8,
+   135.4,
+   137.5,
+   155.6
+  ]
+ },
+ {
+  "title": "Grey Forge",
+  "upid": "2bb98ace-9872-4196-8029-d566c85e3108",
+  "url": "https://www.native-instruments.com/products/grey-forge",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno"
+  ],
+  "moods": [
+   "dark",
+   "moody",
+   "hypnotic",
+   "aggressive"
+  ],
+  "atmosphere": "Dark, brooding techno with a shadowy feel built for evolving live sets.",
+  "best_for": "dark techno drum synth kits for live performance",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   123.0,
+   125.0,
+   126.0,
+   127.0,
+   128.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Halcyon Sky",
+  "upid": "7a8385ae-2c1d-4a8a-88fe-d0287bb83935",
+  "url": "https://www.native-instruments.com/products/halcyon-sky",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "ambient",
+   "downtempo",
+   "chillwave"
+  ],
+  "moods": [
+   "dreamy",
+   "lush",
+   "chill",
+   "futuristic"
+  ],
+  "atmosphere": "Introspective, hazy and reverb-drenched ambient electronica with a slow, floating pulse.",
+  "best_for": "ambient downtempo beats with reverb-washed textures",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   70.0,
+   73.0,
+   74.0,
+   75.0,
+   77.0,
+   85.0,
+   86.0
+  ]
+ },
+ {
+  "title": "Hazy Days",
+  "upid": "0a747eba-c0c8-422c-bf67-a1c3c1877ca8",
+  "url": "https://www.native-instruments.com/products/hazy-days",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "lo-fi hip hop",
+   "soul"
+  ],
+  "moods": [
+   "chill",
+   "warm",
+   "dreamy",
+   "nostalgic"
+  ],
+  "atmosphere": "Laid-back, shuffling and grainy, with mellow synths and soulful chords at around 85-92 BPM.",
+  "best_for": "mellow soulful hip hop drums, keys and vocals",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   85.0,
+   86.0,
+   90.0,
+   91.0,
+   92.0,
+   144.0
+  ]
+ },
+ {
+  "title": "Headland Flow",
+  "upid": "1556f9cf-757d-491a-8b56-64a914fc4238",
+  "url": "https://www.native-instruments.com/products/headland-flow",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "g-funk",
+   "soul",
+   "funk",
+   "trap"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "organic",
+   "nostalgic"
+  ],
+  "atmosphere": "Warm, soulful Southern hip hop with thick grooves, bluesy bass and live-played keys.",
+  "best_for": "Southern hip hop grooves with soulful keys and bluesy bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   84.0,
+   88.0,
+   97.7,
+   142.0,
+   145.1,
+   150.0
+  ]
+ },
+ {
+  "title": "Helios Ray",
+  "upid": "20cb75eb-4248-423b-8d9b-9fd228cee2c2",
+  "url": "https://www.native-instruments.com/products/helios-ray",
+  "genres": [
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "future bass",
+   "experimental",
+   "jazz"
+  ],
+  "moods": [
+   "dreamy",
+   "futuristic",
+   "groovy",
+   "playful"
+  ],
+  "atmosphere": "Kinetic, cosmic leftfield beats mixing LA abstract hip hop with loose London broken-beat soul.",
+  "best_for": "leftfield beats with jazz guitar, vintage keys and soulful stabs",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   85.0,
+   87.0,
+   91.0,
+   113.0,
+   125.0,
+   127.0,
+   183.0
+  ]
+ },
+ {
+  "title": "Hexagon Highway",
+  "upid": "eeec4450-611c-43a5-9257-e635bb710c53",
+  "url": "https://www.native-instruments.com/products/hexagon-highway",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "experimental",
+   "idm",
+   "glitch",
+   "electro"
+  ],
+  "moods": [
+   "futuristic",
+   "aggressive",
+   "hypnotic",
+   "gritty"
+  ],
+  "atmosphere": "Up-front, rhythmically complex electronic drums and warped percussive effects.",
+  "best_for": "experimental electronic drums and percussive effects",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   95.0,
+   125.0,
+   130.0,
+   138.0,
+   155.0,
+   192.0
+  ]
+ },
+ {
+  "title": "Higher Place",
+  "upid": "09c7dbd9-9543-4252-81db-b80169914e7e",
+  "url": "https://www.native-instruments.com/products/higher-place",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "house",
+   "deep house"
+  ],
+  "moods": [
+   "uplifting",
+   "groovy",
+   "nostalgic",
+   "energetic"
+  ],
+  "atmosphere": "Classic US house feel, with drum machine beats and chunky chords at 124-127 BPM.",
+  "best_for": "classic Chicago and NYC style house drums and chords",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   124.0,
+   125.0,
+   126.0,
+   127.0
+  ]
+ },
+ {
+  "title": "Hot List",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/hot-list",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "pop",
+   "trap",
+   "r&b"
+  ],
+  "moods": [
+   "uplifting",
+   "energetic",
+   "lush",
+   "playful"
+  ],
+  "atmosphere": "Bright, radio-style pop and hip hop with crisp drums and lush melodic loops.",
+  "best_for": "chart-style pop and hip hop drums, hooks and chords",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Ignition Code",
+  "upid": "b0bfbf58-8e8f-4160-b02f-608460847752",
+  "url": "https://www.native-instruments.com/products/ignition-code",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "big room",
+   "tech house"
+  ],
+  "moods": [
+   "energetic",
+   "euphoric",
+   "epic",
+   "aggressive"
+  ],
+  "atmosphere": "Festival-scale, rolling peak-time techno with surgical percussion and euphoric leads.",
+  "best_for": "big-room techno drums and heavy basses for peak-time sets",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   125.0,
+   126.0,
+   127.0,
+   128.0
+  ]
+ },
+ {
+  "title": "Indigo Dust",
+  "upid": "8e02d0e9-3b34-4c5c-8fb5-c43eea67f128",
+  "url": "https://www.native-instruments.com/products/indigo-dust",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "deep house"
+  ],
+  "moods": [
+   "moody",
+   "hypnotic",
+   "euphoric",
+   "epic"
+  ],
+  "atmosphere": "Deep, pulsating melodic techno with moody chords and emotive pads that build toward early-hours euphoria.",
+  "best_for": "melodic techno drums, sub-basses and moody chords",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   122.0,
+   123.0,
+   124.0,
+   125.0
+  ]
+ },
+ {
+  "title": "Infamous Flow",
+  "upid": "4d30a114-f278-498c-9f19-c8940291ebd6",
+  "url": "https://www.native-instruments.com/products/infamous-flow",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "r&b",
+   "boom bap",
+   "soul"
+  ],
+  "moods": [
+   "warm",
+   "nostalgic",
+   "lush"
+  ],
+  "atmosphere": "Polished 90s hip hop and R&B, with silky melodies over hard beats at 84-96 BPM.",
+  "best_for": "90s platinum-era hip hop and R&B drums and melodies",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   84.0,
+   87.0,
+   89.0,
+   91.0,
+   93.0,
+   96.0
+  ]
+ },
+ {
+  "title": "Infinite Escape",
+  "upid": "a5bc2b03-f7b1-4ae5-bbe3-1f8c950b4985",
+  "url": "https://www.native-instruments.com/products/infinite-escape",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "minimal",
+   "house",
+   "tech house"
+  ],
+  "moods": [
+   "hypnotic",
+   "dreamy",
+   "futuristic",
+   "chill"
+  ],
+  "atmosphere": "Pared-back micro house with glitchy, evolving percussion, warm subs and deep pads.",
+  "best_for": "minimal and micro house loops, subs and glitchy percussion",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   122.0,
+   125.0,
+   126.0,
+   127.0
+  ]
+ },
+ {
+  "title": "Jersey Ride",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/jersey-ride",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "jersey club",
+   "r&b",
+   "hip hop"
+  ],
+  "moods": [
+   "energetic",
+   "playful",
+   "lush",
+   "groovy"
+  ],
+  "atmosphere": "Danceable Jersey club with a soulful, melodic side and French hip hop polish.",
+  "best_for": "Jersey club kicks with melodic, vocal-driven textures",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Lazer Dice",
+  "upid": "dacb000d-9c82-4d59-b088-5583da535518",
+  "url": "https://www.native-instruments.com/products/lazer-dice",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "future bass",
+   "trap",
+   "edm"
+  ],
+  "moods": [
+   "energetic",
+   "aggressive",
+   "futuristic",
+   "playful"
+  ],
+  "atmosphere": "Heavy, club-aimed future bass with screaming leads, neck-snapping beats and a deep south edge.",
+  "best_for": "future bass leads, 808 kicks and trap-style drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   68.0,
+   88.0,
+   140.0,
+   143.0,
+   154.0
+  ]
+ },
+ {
+  "title": "Lilac Glare",
+  "upid": "0fef80f9-a11e-4dde-8f4c-748b73c119c9",
+  "url": "https://www.native-instruments.com/products/lilac-glare",
+  "genres": [
+   "Electronica / Experimental",
+   "Hip Hop / R&B",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "pop",
+   "r&b",
+   "indie"
+  ],
+  "moods": [
+   "dreamy",
+   "lush",
+   "uplifting",
+   "futuristic"
+  ],
+  "atmosphere": "Dreamy, anthemic pop with pulsating R&B attitude and shimmering guitars.",
+  "best_for": "modern pop and R&B with shimmering guitars and synth leads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   96.0,
+   105.0,
+   106.0,
+   129.0,
+   154.0
+  ]
+ },
+ {
+  "title": "Liquid Energy",
+  "upid": "ebb4be63-9e24-4049-a00e-6e22de752497",
+  "url": "https://www.native-instruments.com/products/liquid-energy",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "acid",
+   "techno",
+   "electro"
+  ],
+  "moods": [
+   "hypnotic",
+   "raw",
+   "energetic",
+   "futuristic"
+  ],
+  "atmosphere": "Pulsing acid techno with squelching basslines, classic drum machines and raw, driving grooves.",
+  "best_for": "acid basslines and classic drum machine sounds for techno",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   88.0,
+   108.0,
+   120.0,
+   123.0,
+   125.0,
+   126.0,
+   128.0,
+   130.0,
+   133.0,
+   135.0
+  ]
+ },
+ {
+  "title": "Lockdown Grind",
+  "upid": "312f6445-5807-40a7-9307-e9cb9cf8cc13",
+  "url": "https://www.native-instruments.com/products/lockdown-grind",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "drill",
+   "trap",
+   "grime"
+  ],
+  "moods": [
+   "dark",
+   "moody",
+   "melancholic",
+   "aggressive"
+  ],
+  "atmosphere": "Icy, tense UK drill with melancholy keys, sliding basses and tightly wound trap drums.",
+  "best_for": "UK drill drums, sliding 808 basses and cold melancholy keys",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   110.0,
+   120.0,
+   124.0,
+   130.0,
+   140.0,
+   144.0,
+   145.0,
+   151.0
+  ]
+ },
+ {
+  "title": "London Grit",
+  "upid": "175c383e-6fdb-4d66-80fc-488be6c3bf08",
+  "url": "https://www.native-instruments.com/products/london-grit",
+  "genres": [
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "grime",
+   "drum & bass",
+   "uk garage"
+  ],
+  "moods": [
+   "dark",
+   "gritty",
+   "raw",
+   "aggressive"
+  ],
+  "atmosphere": "Cold, dark and bass-heavy grime with raw beats and icy distortion.",
+  "best_for": "UK grime beats and heavy sub-bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   138.0,
+   140.0,
+   142.0,
+   145.0
+  ]
+ },
+ {
+  "title": "Lone Forest",
+  "upid": "d2fc4290-e8ae-452c-9197-95fe9aaecfab",
+  "url": "https://www.native-instruments.com/products/lone-forest",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "dub",
+   "techno",
+   "ambient"
+  ],
+  "moods": [
+   "dark",
+   "hypnotic",
+   "eerie",
+   "moody"
+  ],
+  "atmosphere": "Reverb-drenched dub techno with low basslines, dusty drums and haunting atmospheres.",
+  "best_for": "dub techno chords, drones and dusty low-end",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   105.0,
+   110.0,
+   112.0,
+   113.0,
+   115.0,
+   116.0,
+   135.0
+  ]
+ },
+ {
+  "title": "Lucid Mission",
+  "upid": "0469794a-cd9d-4beb-998b-889f448fb709",
+  "url": "https://www.native-instruments.com/products/lucid-mission",
+  "genres": [
+   "EDM"
+  ],
+  "styles": [
+   "trance",
+   "edm",
+   "big room"
+  ],
+  "moods": [
+   "euphoric",
+   "uplifting",
+   "epic",
+   "futuristic"
+  ],
+  "atmosphere": "Soaring trance-influenced EDM with intense synths, build-ups and steady four-to-the-floor beats.",
+  "best_for": "trance-leaning EDM synths, build-ups and leads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   128.0,
+   132.0
+  ]
+ },
+ {
+  "title": "Lunar Echoes",
+  "upid": "dd0f98f5-c8e4-4514-af1f-30cc4e7e757a",
+  "url": "https://www.native-instruments.com/products/lunar-echoes",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "house",
+   "ambient"
+  ],
+  "moods": [
+   "hypnotic",
+   "lush",
+   "moody",
+   "retro"
+  ],
+  "atmosphere": "Cool, expansive melodic techno where Berlin detachment meets Detroit funk, with dub chords.",
+  "best_for": "Detroit and Berlin style melodic techno arps and dub chords",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   126.0,
+   127.0,
+   128.0,
+   131.0,
+   132.0,
+   134.0
+  ]
+ },
+ {
+  "title": "Magnate Hustle",
+  "upid": "def61adf-4fb0-4316-bab1-7455e5b3e03b",
+  "url": "https://www.native-instruments.com/products/magnate-hustle",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "pop",
+   "r&b",
+   "trap"
+  ],
+  "moods": [
+   "uplifting",
+   "playful",
+   "lush",
+   "energetic"
+  ],
+  "atmosphere": "Bright, melodic urban pop with polished drums and guitar-led hooks.",
+  "best_for": "melodic urban pop with guitar licks and polished drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   74.0,
+   94.0,
+   97.0,
+   115.0,
+   119.0,
+   120.0,
+   154.0
+  ]
+ },
+ {
+  "title": "Magnetic Coast",
+  "upid": "db9709f0-2d4e-4cd9-8723-a27bec2d3b48",
+  "url": "https://www.native-instruments.com/products/magnetic-coast",
+  "genres": [
+   "Electronica / Experimental",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "downtempo",
+   "boom bap",
+   "jazz",
+   "experimental"
+  ],
+  "moods": [
+   "chill",
+   "futuristic",
+   "dreamy",
+   "groovy"
+  ],
+  "atmosphere": "Laid-back, smoked-out beats with colorful electronics and jazz-tinged chords at about 85-98 BPM.",
+  "best_for": "Flying Lotus-style beats with jazzy chords and warm drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   85.0,
+   86.0,
+   87.0,
+   87.5,
+   88.0,
+   90.0,
+   94.0,
+   98.0
+  ]
+ },
+ {
+  "title": "Marble Rims",
+  "upid": "08bf6a40-7770-4020-b73b-416444002468",
+  "url": "https://www.native-instruments.com/products/marble-rims",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "west coast hip hop",
+   "g-funk",
+   "funk"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "chill",
+   "retro"
+  ],
+  "atmosphere": "Laid-back, sun-soaked West Coast grooves with thick analog synths and soulful keys.",
+  "best_for": "SoCal low-rider beats with analog synths and funky keys",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   89.0,
+   91.0,
+   96.0,
+   96.1,
+   103.0
+  ]
+ },
+ {
+  "title": "Maschine Central",
+  "upid": "5774e04b-4a95-443a-b945-d7213c80258f",
+  "url": "https://www.native-instruments.com/products/maschine-central",
+  "genres": [
+   "Other"
+  ],
+  "styles": [
+   "pop",
+   "hip hop",
+   "edm"
+  ],
+  "moods": [
+   "energetic",
+   "playful",
+   "groovy",
+   "futuristic"
+  ],
+  "atmosphere": "A broad, genre-spanning toolbox rather than one sound, from retro pop to drill.",
+  "best_for": "all-round starter kits and instruments across many genres",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   72.0,
+   98.0,
+   120.0,
+   128.0,
+   141.0,
+   170.0,
+   174.0
+  ]
+ },
+ {
+  "title": "Meteoric Rise",
+  "upid": "d3443dc8-8ced-43b9-a84e-3171c6c01b07",
+  "url": "https://www.native-instruments.com/products/meteoric-rise",
+  "genres": [
+   "EDM",
+   "Funk / Soul",
+   "Future Bass"
+  ],
+  "styles": [
+   "pop",
+   "future bass",
+   "trap",
+   "r&b"
+  ],
+  "moods": [
+   "uplifting",
+   "energetic",
+   "euphoric",
+   "playful"
+  ],
+  "atmosphere": "Bright, soulful future pop mixing trap-style drums, sharp synths and R&B-like melodies.",
+  "best_for": "soulful future pop with trap drums and melodic hooks",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   79.0,
+   103.4,
+   105.0,
+   107.0,
+   142.0,
+   150.0,
+   160.0,
+   165.0
+  ]
+ },
+ {
+  "title": "Midnight Flow",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/midnight-flow",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "lo-fi hip hop",
+   "jazz",
+   "boom bap"
+  ],
+  "moods": [
+   "chill",
+   "nostalgic",
+   "warm",
+   "dreamy"
+  ],
+  "atmosphere": "Quiet-hours lo-fi with vinyl dust and crackle, jazzy chords and soft guitars.",
+  "best_for": "lo-fi study beats with jazzy keys and dusty drums",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Midnight Sunset",
+  "upid": "189ca398-db6b-452b-9c89-e9b61eefe836",
+  "url": "https://www.native-instruments.com/products/midnight-sunset",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "funk",
+   "disco",
+   "r&b",
+   "nu-disco"
+  ],
+  "moods": [
+   "warm",
+   "retro",
+   "groovy",
+   "nostalgic"
+  ],
+  "atmosphere": "Warm early-80s boogie sound with live horns and guitars, analog synths and crisp drum machines.",
+  "best_for": "early 80s boogie funk and R&B with analog synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   97.5,
+   101.0,
+   102.0,
+   107.0,
+   110.0,
+   110.5,
+   112.0,
+   113.0,
+   120.0
+  ]
+ },
+ {
+  "title": "Molten Veil",
+  "upid": "8e683553-b17a-43bb-bdca-080a430c2bdc",
+  "url": "https://www.native-instruments.com/products/molten-veil",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "tech house",
+   "techno"
+  ],
+  "moods": [
+   "dark",
+   "energetic",
+   "hypnotic",
+   "aggressive"
+  ],
+  "atmosphere": "Dark, heavy and dancefloor-ready tech house with rumbling bass.",
+  "best_for": "dark tech house drum synth kits and floor-rumbling basses",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   123.0,
+   124.0,
+   125.0,
+   126.0
+  ]
+ },
+ {
+  "title": "Mother Board",
+  "upid": "0798f14b-ee24-426f-ae3d-08e14369eeb4",
+  "url": "https://www.native-instruments.com/products/mother-board",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "acid",
+   "techno"
+  ],
+  "moods": [
+   "retro",
+   "futuristic",
+   "groovy",
+   "gritty"
+  ],
+  "atmosphere": "Retro-futuristic Detroit electro with analog drum machine thump, funky stabs and robotic vocals.",
+  "best_for": "Detroit electro beats, acid lines and vocoder chops",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   118.0,
+   123.0,
+   126.0,
+   130.0,
+   135.0,
+   136.0,
+   140.0,
+   146.0
+  ]
+ },
+ {
+  "title": "Motor Impact",
+  "upid": "1d2158f4-9533-4dc9-a36f-82d7ab0b17fe",
+  "url": "https://www.native-instruments.com/products/motor-impact",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "electro",
+   "deep house"
+  ],
+  "moods": [
+   "gritty",
+   "futuristic",
+   "hypnotic",
+   "groovy"
+  ],
+  "atmosphere": "Industrial warehouse grit with bold basslines and steady pads at 123-130 BPM.",
+  "best_for": "Detroit techno and electro drums, basslines and pads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   123.0,
+   125.0,
+   128.0,
+   130.0
+  ]
+ },
+ {
+  "title": "Neo Boogie",
+  "upid": "d9f46d47-f735-4aab-87c8-70ee7d6fd2fc",
+  "url": "https://www.native-instruments.com/products/neo-boogie",
+  "genres": [
+   "Funk / Soul",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "funk",
+   "pop",
+   "electro",
+   "nu-disco"
+  ],
+  "moods": [
+   "groovy",
+   "playful",
+   "retro",
+   "sensual"
+  ],
+  "atmosphere": "Feel-good space-age funk with noodling live bass and robotic beats.",
+  "best_for": "modern funk and boogie with live bass and talk box",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   95.0,
+   98.0,
+   101.0,
+   104.0,
+   108.0,
+   112.0,
+   115.0
+  ]
+ },
+ {
+  "title": "Neon Drive",
+  "upid": "f93be045-e265-46b9-bcac-5e82b2fa6040",
+  "url": "https://www.native-instruments.com/products/neon-drive",
+  "genres": [
+   "Indie / Pop"
+  ],
+  "styles": [
+   "synthwave",
+   "pop",
+   "electro"
+  ],
+  "moods": [
+   "retro",
+   "nostalgic",
+   "lush",
+   "uplifting"
+  ],
+  "atmosphere": "Luminous, hook-led synth pop with a future-retro feel from new romantic to electroclash.",
+  "best_for": "retro-leaning synth pop, melodic synths and drum machines",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   88.0,
+   98.0,
+   100.0,
+   105.0,
+   110.0,
+   115.0,
+   120.0,
+   122.0
+  ]
+ },
+ {
+  "title": "Opaline Drift",
+  "upid": "f88c057c-37c3-4803-b3e6-7fd247111c68",
+  "url": "https://www.native-instruments.com/products/opaline-drift",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "downtempo",
+   "chillwave",
+   "indie"
+  ],
+  "moods": [
+   "dreamy",
+   "warm",
+   "nostalgic",
+   "lush"
+  ],
+  "atmosphere": "Blissful, hazy downtempo with shimmering reverb-washed guitars and warm, saturated drums.",
+  "best_for": "dreamy indie-electronica with reverb guitars and soft drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   84.0,
+   88.0,
+   90.0,
+   116.0,
+   120.0
+  ]
+ },
+ {
+  "title": "Paradise Rinse",
+  "upid": "3c33512e-7485-41ff-ad83-86cce5d0dd91",
+  "url": "https://www.native-instruments.com/products/paradise-rinse",
+  "genres": [
+   "Future Bass",
+   "Techno / House"
+  ],
+  "styles": [
+   "uk garage",
+   "jungle",
+   "deep house"
+  ],
+  "moods": [
+   "groovy",
+   "sensual",
+   "energetic",
+   "uplifting"
+  ],
+  "atmosphere": "Soulful UK bass for the dancefloor, around 118-129 BPM.",
+  "best_for": "UK bass, garage and deep house drums and one-shots",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   118.0,
+   121.0,
+   122.0,
+   123.0,
+   125.0,
+   126.0,
+   129.0
+  ]
+ },
+ {
+  "title": "Paris Heat",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/paris-heat",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "house",
+   "disco",
+   "nu-disco"
+  ],
+  "moods": [
+   "euphoric",
+   "groovy",
+   "retro",
+   "uplifting"
+  ],
+  "atmosphere": "Four-on-the-floor French touch with resonant filters and rising-filter euphoria.",
+  "best_for": "French touch house loops, filtered chops and club drums",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Platinum Bounce",
+  "upid": "b3848a7d-529f-48ff-ad38-ef83c589e075",
+  "url": "https://www.native-instruments.com/products/platinum-bounce",
+  "genres": [
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "trap",
+   "r&b",
+   "west coast hip hop"
+  ],
+  "moods": [
+   "energetic",
+   "aggressive",
+   "groovy",
+   "gritty"
+  ],
+  "atmosphere": "Fat, club-ready beats for radio-style hip hop, dirty south and crossover anthems.",
+  "best_for": "hard-hitting club hip hop and dirty south beats",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   76.0,
+   79.0,
+   82.0,
+   128.0,
+   143.0,
+   149.0
+  ]
+ },
+ {
+  "title": "Polar Flare",
+  "upid": "446713cd-337f-4a11-8207-a75e2367c451",
+  "url": "https://www.native-instruments.com/products/polar-flare",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop",
+   "Techno / House"
+  ],
+  "styles": [
+   "downtempo",
+   "indie",
+   "ambient",
+   "experimental"
+  ],
+  "moods": [
+   "dreamy",
+   "eerie",
+   "organic",
+   "chill"
+  ],
+  "atmosphere": "Cold, organic and otherworldly electronica with found sounds, atmospheric synths and dreamy vocals.",
+  "best_for": "organic electronica with found sounds and dreamy vocals",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   103.0,
+   115.0,
+   116.0,
+   118.0,
+   121.0
+  ]
+ },
+ {
+  "title": "Prismatic Bliss",
+  "upid": "bbb7d6dd-da5b-4cf6-b07b-cd0524368197",
+  "url": "https://www.native-instruments.com/products/prismatic-bliss",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "ambient",
+   "experimental",
+   "downtempo"
+  ],
+  "moods": [
+   "dreamy",
+   "lush",
+   "spiritual",
+   "hypnotic"
+  ],
+  "atmosphere": "Immersive, textured ambient with drones and noise-scapes, in the line of Eno, Aphex Twin and Boards of Canada.",
+  "best_for": "ambient textures, drones and field recordings",
+  "maschine_plus": false,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Prospect Haze",
+  "upid": "28d49f91-7a19-4b9a-8787-fd560dd2e078",
+  "url": "https://www.native-instruments.com/products/prospect-haze",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "jazz",
+   "soul",
+   "funk"
+  ],
+  "moods": [
+   "nostalgic",
+   "chill",
+   "warm",
+   "gritty"
+  ],
+  "atmosphere": "Swinging, laid-back 90s East Coast sound with drums sampled from vinyl.",
+  "best_for": "swinging 90s East Coast sampled drums and keys",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   72.8,
+   85.1,
+   87.0,
+   87.7,
+   88.0,
+   90.0,
+   93.0
+  ]
+ },
+ {
+  "title": "Pulswerk",
+  "upid": "528df6d0-ba24-4e00-9480-9f191df3b0db",
+  "url": "https://www.native-instruments.com/products/pulswerk",
+  "genres": [
+   "EDM",
+   "Techno / House"
+  ],
+  "styles": [
+   "minimal",
+   "techno",
+   "house"
+  ],
+  "moods": [
+   "hypnotic",
+   "futuristic",
+   "groovy",
+   "raw"
+  ],
+  "atmosphere": "Clean, precise minimal techno and house with edgy, polished grooves.",
+  "best_for": "minimal techno and house grooves with tight, pitched drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   123.0,
+   126.0
+  ]
+ },
+ {
+  "title": "Pure Drip",
+  "upid": "d7e7f25e-48d2-469a-a62e-10f52db4f56b",
+  "url": "https://www.native-instruments.com/products/pure-drip",
+  "genres": [
+   "Hip Hop / R&B",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "trap",
+   "pop",
+   "r&b"
+  ],
+  "moods": [
+   "energetic",
+   "lush",
+   "futuristic",
+   "moody"
+  ],
+  "atmosphere": "Rumbling 808 trap with bright, colorful synths and wavy melodic chops, aimed at chart-style hip hop.",
+  "best_for": "modern trap and melodic hip hop beats with 808s",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   116.9,
+   120.0,
+   130.0,
+   132.0,
+   133.0,
+   136.3,
+   138.0,
+   162.0
+  ]
+ },
+ {
+  "title": "Queensbridge Story",
+  "upid": "40c0bae5-e484-4447-9893-51faf44b45c9",
+  "url": "https://www.native-instruments.com/products/queensbridge-story",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap"
+  ],
+  "moods": [
+   "gritty",
+   "dark",
+   "raw",
+   "nostalgic"
+  ],
+  "atmosphere": "Hard New York hip hop with clean melodies under dirty beats, mostly 82-100 BPM.",
+  "best_for": "East Coast boom bap drums and melodies in Havoc's style",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   82.0,
+   84.0,
+   91.1,
+   100.0,
+   130.0,
+   168.0
+  ]
+ },
+ {
+  "title": "Radiant Horizon",
+  "upid": "3f6e9363-56bf-492a-be68-55f19b5c6317",
+  "url": "https://www.native-instruments.com/products/radiant-horizon",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "pop",
+   "dancehall",
+   "reggaeton",
+   "afrobeats"
+  ],
+  "moods": [
+   "uplifting",
+   "warm",
+   "playful",
+   "groovy"
+  ],
+  "atmosphere": "Upbeat, tropical urban pop with bouncy Caribbean-style rhythms and bass-heavy low end.",
+  "best_for": "tropical urban pop rhythms, pitched vocals and bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   101.0,
+   105.0,
+   120.0,
+   127.0
+  ]
+ },
+ {
+  "title": "Rage Circuit",
+  "upid": "b10c2df9-016a-4159-a034-21b0da4f5af3",
+  "url": "https://www.native-instruments.com/products/rage-circuit",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "trap",
+   "hyperpop",
+   "experimental"
+  ],
+  "moods": [
+   "aggressive",
+   "futuristic",
+   "energetic",
+   "gritty"
+  ],
+  "atmosphere": "Distorted, hyper-digital rage trap with huge 808s and glitchy leads.",
+  "best_for": "rage and hypertrap with huge 808s and digital leads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   146.0,
+   150.0,
+   151.0,
+   156.0
+  ]
+ },
+ {
+  "title": "Rare Vibrations",
+  "upid": "27b68295-a044-4bf9-b36d-f8ec6c8c24f2",
+  "url": "https://www.native-instruments.com/products/rare-vibrations",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "jazz",
+   "neo-soul",
+   "boom bap",
+   "r&b"
+  ],
+  "moods": [
+   "warm",
+   "chill",
+   "lush",
+   "groovy"
+  ],
+  "atmosphere": "Crisp, smooth jazz with electronic and hip hop touches, using synth textures, key licks and silky guitar.",
+  "best_for": "jazz-leaning hip hop and neo-soul keys, bass and guitar",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   90.0,
+   92.0,
+   96.0
+  ]
+ },
+ {
+  "title": "Raw Rhythm",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/raw-rhythm",
+  "genres": [
+   "Hip Hop / R&B",
+   "Techno / House"
+  ],
+  "styles": [
+   "house",
+   "breakbeat",
+   "uk garage"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "groovy",
+   "warm"
+  ],
+  "atmosphere": "Dusty, swung sampler house with saturated bass and warped stabs.",
+  "best_for": "raw sampler house drums and saturated basslines",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ },
+ {
+  "title": "Raw Voltage",
+  "upid": "57584312-db33-4964-bd5d-6f356730d805",
+  "url": "https://www.native-instruments.com/products/raw-voltage",
+  "genres": [
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "techno",
+   "experimental",
+   "idm"
+  ],
+  "moods": [
+   "raw",
+   "gritty",
+   "futuristic",
+   "organic"
+  ],
+  "atmosphere": "Grainy, noisy analog sound from a large modular system, from clinical to rough.",
+  "best_for": "modular analog drums, basses and leads for electronica",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   100.0,
+   111.0,
+   115.0,
+   119.0,
+   120.0,
+   129.0,
+   130.0,
+   131.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Resonant Blaze",
+  "upid": "0cca1739-01fe-4555-9280-7d6a699e91a3",
+  "url": "https://www.native-instruments.com/products/resonant-blaze",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "drum & bass",
+   "jungle",
+   "dubstep"
+  ],
+  "moods": [
+   "dark",
+   "aggressive",
+   "epic",
+   "energetic"
+  ],
+  "atmosphere": "Heavy, brooding bass music with seismic low end and fast breakbeat rhythms.",
+  "best_for": "jungle and drum & bass breaks with heavy sub-bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   167.0,
+   170.0,
+   172.0,
+   174.0,
+   180.0
+  ]
+ },
+ {
+  "title": "Rhythm Source",
+  "upid": "34ebfec3-1bb2-4b05-9180-cc69a5d284fc",
+  "url": "https://www.native-instruments.com/products/rhythm-source",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "jungle",
+   "drum & bass",
+   "breakbeat"
+  ],
+  "moods": [
+   "energetic",
+   "aggressive",
+   "raw",
+   "groovy"
+  ],
+  "atmosphere": "Rough, rolling jungle and drum and bass with heavy sub bass and MC-style vocals.",
+  "best_for": "jungle breaks, sub bass and MC vocal chops",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   160.0,
+   170.0,
+   172.0,
+   174.0
+  ]
+ },
+ {
+  "title": "Rising Crescent",
+  "upid": "967427ce-f5ea-4eee-9591-b958bbcd63b1",
+  "url": "https://www.native-instruments.com/products/rising-crescent",
+  "genres": [
+   "Electronica / Experimental"
+  ],
+  "styles": [
+   "world",
+   "experimental",
+   "downtempo"
+  ],
+  "moods": [
+   "spiritual",
+   "organic",
+   "hypnotic",
+   "eerie"
+  ],
+  "atmosphere": "Mediterranean and Near Eastern color with hand drums and lutes, set against modern bass.",
+  "best_for": "Mediterranean and Eastern instruments with modern bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   80.0,
+   90.0,
+   95.0,
+   98.0,
+   102.0,
+   112.0,
+   118.0,
+   120.0,
+   130.5
+  ]
+ },
+ {
+  "title": "Rolling Tides",
+  "upid": "575f3ede-c88e-46c0-a1af-5bcd96a9e35f",
+  "url": "https://www.native-instruments.com/products/rolling-tides",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "drum & bass",
+   "downtempo",
+   "future bass"
+  ],
+  "moods": [
+   "lush",
+   "dreamy",
+   "uplifting",
+   "hypnotic"
+  ],
+  "atmosphere": "Flowing, melodic liquid drum and bass with ethereal pads, soulful vocals and pulsing basses.",
+  "best_for": "liquid drum and bass breaks, pads and soulful vocals",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   174.0
+  ]
+ },
+ {
+  "title": "Sacred Futures",
+  "upid": "b5a830d0-516f-4809-9ec9-fe929e129f2d",
+  "url": "https://www.native-instruments.com/products/sacred-futures",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "trap",
+   "hip hop"
+  ],
+  "moods": [
+   "uplifting",
+   "dreamy",
+   "gritty",
+   "futuristic"
+  ],
+  "atmosphere": "Boom bap heritage in a clean, modern frame: hard drums, crisp hooks and hazy atmospheres.",
+  "best_for": "modern hip hop and trap with boom bap roots",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   83.4,
+   85.0,
+   88.0,
+   120.0,
+   127.0,
+   142.0,
+   144.0,
+   150.0,
+   159.0,
+   160.0
+  ]
+ },
+ {
+  "title": "Sasha",
+  "upid": "e19c1e91-d238-4274-b741-1ad7892f85e2",
+  "url": "https://www.native-instruments.com/products/artist-expansion-sasha",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "house",
+   "ambient"
+  ],
+  "moods": [
+   "dreamy",
+   "hypnotic",
+   "gritty",
+   "lush"
+  ],
+  "atmosphere": "Ethereal pads and pulsing percussion with a psychedelic, meditative feel, over textured bass.",
+  "best_for": "atmospheric progressive house and techno with psychedelic pads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   84.0,
+   119.0,
+   120.0,
+   122.0,
+   125.0,
+   128.0
+  ]
+ },
+ {
+  "title": "Satin Looks",
+  "upid": "e9ff971a-a275-4f7b-be8d-dde3a0bf4d38",
+  "url": "https://www.native-instruments.com/products/satin-looks",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "r&b",
+   "soul",
+   "pop"
+  ],
+  "moods": [
+   "sensual",
+   "warm",
+   "lush",
+   "nostalgic"
+  ],
+  "atmosphere": "Smooth, emotive R&B tracing late-80s ballads through 90s cuts to contemporary beats.",
+  "best_for": "R&B chords, keys and drums from 80s ballads to now",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   75.9,
+   86.0,
+   97.0,
+   108.0,
+   120.0,
+   127.0,
+   137.0
+  ]
+ },
+ {
+  "title": "Sierra Grove",
+  "upid": "9b799ff3-fad7-4603-afad-bef42c4e495a",
+  "url": "https://www.native-instruments.com/products/sierra-grove",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "neo-soul",
+   "soul",
+   "funk"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "raw",
+   "lush"
+  ],
+  "atmosphere": "Groove-heavy modern soul with saturated drums and funky electric keys.",
+  "best_for": "modern soul keys, guitars and saturated drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   83.0,
+   85.0,
+   88.0,
+   92.0,
+   140.0,
+   165.0
+  ]
+ },
+ {
+  "title": "Solar Breeze",
+  "upid": "059e9d4f-2110-4a69-977b-da842f5110e6",
+  "url": "https://www.native-instruments.com/products/solar-breeze",
+  "genres": [
+   "Electronica / Experimental",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "indie",
+   "downtempo",
+   "pop"
+  ],
+  "moods": [
+   "dreamy",
+   "organic",
+   "warm",
+   "uplifting"
+  ],
+  "atmosphere": "Open, shimmering indie electronica with an earthy, organic pulse.",
+  "best_for": "indie electronica with guitar licks and acoustic-electronic kits",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   94.0,
+   100.0,
+   105.0,
+   120.0,
+   122.0,
+   128.0,
+   132.0
+  ]
+ },
+ {
+  "title": "Soul Magic",
+  "upid": "ad6c81d2-aba9-4112-a225-85ed1b88a423",
+  "url": "https://www.native-instruments.com/products/soul-magic",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "soul",
+   "funk",
+   "r&b"
+  ],
+  "moods": [
+   "warm",
+   "nostalgic",
+   "groovy",
+   "organic"
+  ],
+  "atmosphere": "Five decades of soul, from 60s swing and 70s funk to 80s electronic and 90s R&B.",
+  "best_for": "vintage soul and funk kits with live bass and organs",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   79.0,
+   83.0,
+   86.0,
+   95.0,
+   118.0,
+   120.0,
+   131.5
+  ]
+ },
+ {
+  "title": "Static Friction",
+  "upid": "b5ca8c67-3eb7-41e3-bd4f-10609c45115e",
+  "url": "https://www.native-instruments.com/products/static-friction",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "tech house",
+   "house",
+   "techno"
+  ],
+  "moods": [
+   "energetic",
+   "hypnotic",
+   "groovy",
+   "aggressive"
+  ],
+  "atmosphere": "Relentless, driving tech house built for the main floor.",
+  "best_for": "tech house drums, basses and spoken word samples",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   119.0,
+   123.0,
+   125.0,
+   128.0,
+   133.0
+  ]
+ },
+ {
+  "title": "Street Swarm",
+  "upid": "f401b93c-25a1-4a58-b4fd-4e4be0a03e6c",
+  "url": "https://www.native-instruments.com/products/street-swarm",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "nostalgic",
+   "dark"
+  ],
+  "atmosphere": "Raw early-90s New York hip hop: boom bap drums, dusty pianos and funky bass.",
+  "best_for": "90s New York boom bap drums and dusty samples",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   78.0,
+   86.0,
+   88.0,
+   148.0
+  ]
+ },
+ {
+  "title": "System Clash",
+  "upid": "1b36666a-90ba-4c74-ba2d-7d644722103e",
+  "url": "https://www.native-instruments.com/products/system-clash",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "dancehall",
+   "reggae",
+   "west coast hip hop"
+  ],
+  "moods": [
+   "warm",
+   "groovy",
+   "chill",
+   "dark"
+  ],
+  "atmosphere": "Heavy yet soulful hip hop with dancehall bounce, deep bass and mellow, warm textures.",
+  "best_for": "dancehall and reggae-flavoured hip hop drums and deep bass",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   75.0,
+   86.0,
+   88.0,
+   130.0,
+   131.0,
+   132.0,
+   153.0
+  ]
+ },
+ {
+  "title": "The Stereotypes",
+  "upid": "6a27bfae-7cae-4c60-8916-907b64416d9b",
+  "url": "https://www.native-instruments.com/products/artist-expansion-the-stereotypes",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "pop",
+   "r&b",
+   "trap",
+   "edm"
+  ],
+  "moods": [
+   "energetic",
+   "uplifting",
+   "playful",
+   "groovy"
+  ],
+  "atmosphere": "Polished, clean-cut contemporary pop, hip hop and R&B with melodic hooks, popping bass and crisp drums.",
+  "best_for": "chart-style pop, hip hop and R&B loops and kits",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   91.0,
+   100.0,
+   109.0,
+   120.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Thirty",
+  "upid": "9f8786c1-6b87-4aaa-b05c-0a4578642684",
+  "url": "https://www.native-instruments.com/products/thirty",
+  "genres": [
+   "Electronica / Experimental",
+   "Future Bass",
+   "Hip Hop / R&B",
+   "Techno / House"
+  ],
+  "styles": [
+   "electro",
+   "experimental",
+   "house"
+  ],
+  "moods": [
+   "futuristic",
+   "retro",
+   "playful",
+   "hypnotic"
+  ],
+  "atmosphere": "A varied set of sounds resampled from NI's own instruments, leaning forward rather than retro.",
+  "best_for": "resampled NI synth sounds across several genres",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   92.0,
+   125.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Timeless Glow",
+  "upid": "1ab3c1d6-9b88-486b-97cd-3e814ee640f6",
+  "url": "https://www.native-instruments.com/products/timeless-glow",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "house",
+   "deep house",
+   "disco"
+  ],
+  "moods": [
+   "sensual",
+   "warm",
+   "nostalgic",
+   "groovy"
+  ],
+  "atmosphere": "Soulful, silky classic Chicago-style house with sensual chords and vocals.",
+  "best_for": "classic soulful house drums, chords and vocal chops",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   122.0,
+   123.0,
+   125.0
+  ]
+ },
+ {
+  "title": "Transistor Punch",
+  "upid": "c58f7c7c-05a8-466f-bc65-ba8c27ed7378",
+  "url": "https://www.native-instruments.com/products/transistor-punch",
+  "genres": [
+   "EDM",
+   "Electronica / Experimental",
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "house",
+   "edm"
+  ],
+  "moods": [
+   "energetic",
+   "futuristic",
+   "groovy",
+   "hypnotic"
+  ],
+  "atmosphere": "Crisp, tight club sounds at 120-123 BPM.",
+  "best_for": "punchy techno, house and EDM drums and synths",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   122.0,
+   123.0
+  ]
+ },
+ {
+  "title": "Trill Rays",
+  "upid": "cae29f73-35fd-49ee-b9b6-c6c30abbdc6c",
+  "url": "https://www.native-instruments.com/products/trill-rays",
+  "genres": [
+   "Hip Hop / R&B",
+   "Indie / Pop"
+  ],
+  "styles": [
+   "pop",
+   "trap",
+   "r&b"
+  ],
+  "moods": [
+   "energetic",
+   "uplifting",
+   "playful",
+   "lush"
+  ],
+  "atmosphere": "Vocal-led chart pop, hip hop and trap with big bass hits and catchy keys.",
+  "best_for": "vocal chops, trap drums and catchy keys for pop beats",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   90.0,
+   98.0,
+   100.0,
+   102.0,
+   109.0,
+   160.0
+  ]
+ },
+ {
+  "title": "True School",
+  "upid": "3233cb4b-426f-4c17-bf3a-010cc495a18f",
+  "url": "https://www.native-instruments.com/products/true-school",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "hip hop"
+  ],
+  "moods": [
+   "gritty",
+   "raw",
+   "groovy",
+   "futuristic"
+  ],
+  "atmosphere": "Old-school hip hop craft fused with modern sound design and drum programming.",
+  "best_for": "gritty hip hop drums that mix old and new school",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   86.2,
+   88.0,
+   88.5,
+   89.0,
+   100.0,
+   142.0
+  ]
+ },
+ {
+  "title": "Velvet Bloom",
+  "upid": "9e8f96d2-01a2-48f3-b065-be784667fe34",
+  "url": "https://www.native-instruments.com/products/velvet-bloom",
+  "genres": [
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "r&b",
+   "neo-soul",
+   "pop"
+  ],
+  "moods": [
+   "warm",
+   "lush",
+   "sensual",
+   "chill"
+  ],
+  "atmosphere": "Lush, laid-back soulful R&B with organic melodics and flexible grooves.",
+  "best_for": "soulful R&B chords, guitars and laid-back drums",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   75.0,
+   118.0,
+   120.0,
+   127.0,
+   147.0,
+   164.0
+  ]
+ },
+ {
+  "title": "Velvet Lounge",
+  "upid": "aaa74177-b546-40c2-b25b-393672e4d05c",
+  "url": "https://www.native-instruments.com/products/velvet-lounge",
+  "genres": [
+   "Future Bass",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "neo-soul",
+   "r&b",
+   "future bass"
+  ],
+  "moods": [
+   "sensual",
+   "dreamy",
+   "lush",
+   "chill"
+  ],
+  "atmosphere": "Sultry, liquid future soul with chilled atmospheres and forward-looking rhythms.",
+  "best_for": "future soul chords and liquid atmospheres",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   79.0,
+   120.0,
+   135.0,
+   137.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Vintage Heat",
+  "upid": "c6d0978c-09bb-45c7-ad9b-bea861595b5e",
+  "url": "https://www.native-instruments.com/products/vintage-heat",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "boom bap",
+   "funk",
+   "soul",
+   "electro"
+  ],
+  "moods": [
+   "warm",
+   "retro",
+   "gritty",
+   "groovy"
+  ],
+  "atmosphere": "Warm, meaty old-school drums with vinyl and analog-hardware character.",
+  "best_for": "vintage analog drum machine kits for old-school beats",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   94.0,
+   100.0,
+   105.0,
+   112.0,
+   122.0,
+   140.0
+  ]
+ },
+ {
+  "title": "Void Eclipse",
+  "upid": "7d6b4862-7922-444a-9c21-9dba7cbe19bc",
+  "url": "https://www.native-instruments.com/products/void-eclipse",
+  "genres": [
+   "Techno / House"
+  ],
+  "styles": [
+   "techno",
+   "acid",
+   "electro"
+  ],
+  "moods": [
+   "dark",
+   "aggressive",
+   "gritty",
+   "raw"
+  ],
+  "atmosphere": "Hard-edged underground techno with rough textures, acid lines and EBM-style dark grooves.",
+  "best_for": "hard techno with acid and EBM influences",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   133.0,
+   134.0,
+   140.0,
+   141.0,
+   142.0,
+   143.0
+  ]
+ },
+ {
+  "title": "Warped Symmetry",
+  "upid": "5768666b-8fe2-46bd-9596-af65482a2a07",
+  "url": "https://www.native-instruments.com/products/warped-symmetry",
+  "genres": [
+   "Electronica / Experimental"
+  ],
+  "styles": [
+   "idm",
+   "downtempo",
+   "electro",
+   "experimental"
+  ],
+  "moods": [
+   "warm",
+   "nostalgic",
+   "dreamy",
+   "organic"
+  ],
+  "atmosphere": "Homespun, head-nodding melodic electronica with warm analog bass and organic rhythm.",
+  "best_for": "melodic, song-oriented electronica with analog bass and pads",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   96.0,
+   102.0,
+   105.0,
+   110.0,
+   116.0,
+   117.0,
+   118.0,
+   120.0,
+   122.0
+  ]
+ },
+ {
+  "title": "Young Phantom",
+  "upid": "dc0fc1ac-8f2b-4b79-8c33-dd0af1d7aecb",
+  "url": "https://www.native-instruments.com/products/young-phantom",
+  "genres": [
+   "Future Bass"
+  ],
+  "styles": [
+   "drill",
+   "r&b"
+  ],
+  "moods": [
+   "dark",
+   "aggressive",
+   "melancholic",
+   "eerie"
+  ],
+  "atmosphere": "Dark, minimal drill with sliding subs and frantic percussion at around 140-150 BPM.",
+  "best_for": "UK and US drill sliding 808s and dark samples",
+  "maschine_plus": true,
+  "analysed": true,
+  "tempos": [
+   120.0,
+   140.0,
+   141.0,
+   142.0,
+   144.0,
+   151.0
+  ]
+ },
+ {
+  "title": "Zona Ritmo",
+  "upid": null,
+  "url": "https://www.native-instruments.com/products/zona-ritmo",
+  "genres": [
+   "Funk / Soul",
+   "Hip Hop / R&B"
+  ],
+  "styles": [
+   "reggaeton",
+   "latin",
+   "trap",
+   "baile funk"
+  ],
+  "moods": [
+   "energetic",
+   "playful",
+   "groovy",
+   "warm"
+  ],
+  "atmosphere": "Fiery modern Latin sound with reggaeton rhythms, trap 808s and Brazilian funk bounce.",
+  "best_for": "Latin trap and reggaeton drums with Latin instruments",
+  "maschine_plus": true,
+  "analysed": false,
+  "tempos": []
+ }
+]
