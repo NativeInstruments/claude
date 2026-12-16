@@ -13,6 +13,11 @@
       "name": "kontakt-developer",
       "source": "./plugins/kontakt-developer",
       "description": "Skills for developing Kontakt instruments and tools"
+    },
+    {
+      "name": "maschine-plus",
+      "source": "./plugins/maschine-plus",
+      "description": "Skills for developing for the Maschine+ and making music on it"
     }
   ]
 }

@@ -9,6 +9,8 @@ Claude plugins provided by Native Instruments.
 - **kontakt-developer** — Kontakt instruments and tools: KSP binding, the `kontakt` package,
   Kontakt Controls, the Kontakt MCP dev loop. **Builds on `komplete-script`** — install both
   for Kontakt UI work.
+- **maschine-plus** — The Maschine+: your own software on it, music through Maschine's MCP
+  server, Custom Resources (UI) and Custom VSTs.
 
 ## Install the marketplace
 
@@ -29,6 +31,7 @@ Or from remote by URL instead:
 ```
 /plugin install komplete-script@native-instruments
 /plugin install kontakt-developer@native-instruments
+/plugin install maschine-plus@native-instruments
 ```
 
 ## Update
