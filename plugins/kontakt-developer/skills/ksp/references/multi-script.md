@@ -6,8 +6,8 @@ Same syntax as instrument scripts, but a raw MIDI processor (saved with the mult
 
 - Callbacks: `on init`, `on persistence_changed`, `on midi_in` (every MIDI event), `on ui_control (...)`.
 - `$EVENT_ID` exists for every MIDI event (not only notes).
-- Not available: `change_note()`, `change_velo()`, `play_note()`, `note_off()` and other voice/note-event commands. Modify events with `set_event_par()` instead.
-- `ignore_midi` — drop the triggering event.
+- Not available: `change_note()`, `change_velo()`, `play_note()`, `note_off()` and other voice/note-event commands, including `send_note_*` and `set_event_parent()` [8.16+]. Modify events with `set_event_par()` instead.
+- `ignore_midi` — drop the triggering event. `consume_event()` [8.16+] also works in `on midi_in` (see `note-expression.md`).
 - `set_midi(<channel>, <command>, <byte1>, <byte2>)` — emit any MIDI event.
 - `event_status()` returns `$EVENT_STATUS_MIDI_QUEUE` for active MIDI events.
 

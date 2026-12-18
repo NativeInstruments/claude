@@ -33,3 +33,4 @@ KSP has no command for MIDI learn assignments, and they are indexed **per script
 ## Compatibility
 
 - An NKI saved in a newer Kontakt doesn't open in an older one. A command the running Kontakt doesn't know makes the script fail to compile. Respect the instrument's target version (SKILL.md → Version discipline).
+- Kontakt 8.16 reserves `~EVENT_VELOCITY`, `~CC_VALUE`, `~POLY_AT_VALUE`, `~RPN_VALUE` and `~NC_VALUE` (`events.md` → High-resolution values). A shipped script that declares a variable with one of these exact names (case-sensitive) stops compiling in 8.16. Rename it; a renamed persistent variable loses its saved values (see Persistent variables).

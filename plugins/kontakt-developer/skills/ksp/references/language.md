@@ -149,18 +149,19 @@ end function
 
 ## Callbacks
 
-`on <name> ... end on`. Each callback has a unique `$NI_CALLBACK_ID`; `$NI_CALLBACK_TYPE` = `$NI_CB_TYPE_{ASYNC_COMPLETE,CONTROLLER,INIT,LISTENER,NOTE,NOTE_CONTROLLER,NRPN,PERSISTENCE_CHANGED,PGS,POLY_AT,RELEASE,RPN,UI_CONTROL,UI_CONTROLS,UI_UPDATE}` (multi: `$NI_CB_TYPE_MIDI_IN`).
+`on <name> ... end on`. Each callback has a unique `$NI_CALLBACK_ID`; `$NI_CALLBACK_TYPE` = `$NI_CB_TYPE_{ASYNC_COMPLETE,CONTROLLER,INIT,LISTENER,NOTE,NOTE_CONTROLLER,NRPN,PERSISTENCE_CHANGED,PGS,POLY_AT,RELEASE,RPN,UI_CONTROL,UI_CONTROLS,UI_UPDATE}`, note expression [8.16+] `$NI_CB_TYPE_{VOLUME,PAN,TUNING,EXPRESSION,BRIGHTNESS,TIMBRE}` (multi: `$NI_CB_TYPE_MIDI_IN`).
 
 | Callback | Fires on | Key built-ins |
 |---|---|---|
 | `on init` | script apply, instrument/preset load, engine restart, snapshot load (types 0/2) | |
 | `on persistence_changed` | after `on init`, after snapshot load | |
-| `on note` | Note On | `$EVENT_ID`, `$EVENT_NOTE`, `$EVENT_VELOCITY` |
+| `on note` | Note On | `$EVENT_ID`, `$EVENT_NOTE`, `$EVENT_VELOCITY`, `~EVENT_VELOCITY` [8.16+] |
 | `on release` | Note Off | same as note |
-| `on controller` | CC, pitch bend, channel pressure | `$CC_NUM`, `%CC[]` |
-| `on poly_at` | poly aftertouch | `$POLY_AT_NUM`, `%POLY_AT[]` |
-| `on note_controller` [8.0+] | MIDI 2.0 per-note controller / pitch bend (only from KSP in another slot) | `$NC_NUM`, `$NC_NOTE`, `$NC_VALUE` |
-| `on rpn` / `on nrpn` | RPN / NRPN | `$RPN_ADDRESS`, `$RPN_VALUE` |
+| `on controller` | CC, pitch bend, channel pressure | `$CC_NUM`, `%CC[]`, `~CC_VALUE` [8.16+] |
+| `on poly_at` | poly aftertouch | `$POLY_AT_NUM`, `%POLY_AT[]`, `~POLY_AT_VALUE` [8.16+] |
+| `on note_controller` [8.0+] | MIDI 2.0 per-note controller / pitch bend: from KSP in another slot; external MIDI 2.0 per-note controllers too [8.16+], which pass here before becoming note expressions (`note-expression.md`) | `$NC_NUM`, `$NC_NOTE`, `$NC_VALUE`, `~NC_VALUE` [8.16+] |
+| `on note_{volume,pan,tuning}`, `on note_{expression,brightness,timbre}` [8.16+] | per-note expression (MPE / MIDI 2.0), or `send_note_*` from an earlier slot. See `note-expression.md` | `$EVENT_ID`, `$NOTE_{VOLUME,PAN,TUNING}`, `~NOTE_{EXPRESSION,BRIGHTNESS,TIMBRE}` |
+| `on rpn` / `on nrpn` | RPN / NRPN | `$RPN_ADDRESS`, `$RPN_VALUE`, `~RPN_VALUE` [8.16+] |
 | `on ui_control (<widget>)` | user input, host automation or MIDI learn changes that widget — **not** script assignments (see below) | `$NI_UI_ID` [7.6+] |
 | `on ui_controls` [7.8+] | any widget change; runs before the widget's own `ui_control` | `$NI_UI_ID` |
 | `on ui_update` | any Kontakt GUI change (frequent!) | |
