@@ -3,14 +3,15 @@
 # KSP events, MIDI, keyboard, groups
 
 Units: time µs, tune millicents (100000 = 1 semitone), volume millidecibels (1000 = 1 dB), pan −1000…1000.
-`<event-id>` also accepts `$ALL_EVENTS` or `by_marks(<mark>)` unless noted.
+`<event-id>` also accepts `$ALL_EVENTS` or `by_marks(<mark>)` unless noted. Many commands also accept `children_of()` / `descendants_of()` [8.16+] (list in `note-expression.md`).
 
 ## Event built-ins
 
 - `$EVENT_ID`, `$EVENT_NOTE`, `$EVENT_VELOCITY` — event that fired `on note`/`on release`.
 - `$NOTE_HELD` — 1 if triggering key still held.
 - `%KEY_DOWN[<note>]`, `%KEY_DOWN_OCT[<0…11>]` — key held states.
-- `%CC[<cc>]`, `%CC_TOUCHED[<cc>]`, `$CC_NUM`; `%POLY_AT[<note>]`, `$POLY_AT_NUM`; `$RPN_ADDRESS`, `$RPN_VALUE` (0…16383).
+- `%CC[<cc>]`, `%CC_TOUCHED[<cc>]`, `$CC_NUM`; `%POLY_AT[<note>]`, `$POLY_AT_NUM`; `$RPN_ADDRESS`, `$RPN_VALUE` (0…16383). From 8.16, controller values are cached per MIDI port and channel, so values from ports 2–4 no longer overwrite the entries of port 1.
+- Real twins at MIDI 2.0 resolution [8.16+]: `~EVENT_VELOCITY`, `~CC_VALUE`, `~POLY_AT_VALUE`, `~RPN_VALUE`, `~NC_VALUE` (see High-resolution values).
 - `$VCC_PITCH_BEND`, `$VCC_MONO_AT` — virtual CC numbers (use in `on controller`, `set_controller`). `$VNC_PITCH_BEND` [8.0+] — per-note pitch bend.
 - `%GROUPS_AFFECTED` — groups hit by current note (size via `num_elements`; before allow/disallow).
 - `%EVENT_PAR[<idx>]` — `$EVENT_PAR_0…3` and custom 4…15 of `$EVENT_ID`.
@@ -21,12 +22,14 @@ Event IDs come from an ever-increasing counter and are never reused, so a stored
 
 ## Generating and stopping notes
 
-- `play_note(<note>, <velocity 1…127>, <sample-offset µs>, <duration µs>)` → event ID. Duration `-1` = until triggering note released; `0` = whole sample, but the event stays alive until `note_off()`, even after a one-shot sample has ended. Velocity outside 1…127 is clamped with a warning; a note outside 0…127 logs a warning and plays nothing.
+- `play_note(<note>, <velocity 1…127>, <sample-offset µs>, <duration µs>)` → event ID. Duration `-1` = until triggering note released; `0` = whole sample, but the event stays alive until `note_off()`, even after a one-shot sample has ended. Velocity outside 1…127 is clamped with a warning; a note outside 0…127 logs a warning and plays nothing. A real velocity creates a MIDI 2.0 note-on [8.16+] (see High-resolution values).
   - Sample offset: must stay strictly below the zone's S.Mod range, in every source mode. An offset at or beyond it is not clamped: playback starts from 0. Give S.Mod a little headroom (e.g. 4801 samples for a 4800-sample window).
 - `note_off(<event-id>[, <time-offset µs>])` — like key release; fires `on release`. Offset arg [8.0+].
 - `fade_in(<event-id>, <µs>[, <curve>])`, `fade_out(<event-id>, <µs>, <stop-voice 0|1>[, <curve>])` — curve [8.12+]: `$NI_FADE_LINEAR` (default), `$NI_FADE_EQUAL_POWER`, `$NI_FADE_S_CURVE`, `$NI_FADE_EXPONENTIAL`, `$NI_FADE_LOGARITHMIC`.
 - `ignore_event(<event-id>)` — drop note in `on note`/`on release` (loses vol/tune/pan). In `on release` this means no release at all: release-trigger groups don't play, and looped samples keep sounding indefinitely, whatever the sustain pedal does.
 - `ignore_controller` — drop CC/pitch bend/aftertouch in `on controller` or `on poly_at`.
+- `consume_event()` [8.16+] — claim the current event: later slots and the modulators don't receive it, and child notes don't inherit it. Acts only on the current callback's event type. In `on note`, `on release`, `on controller`, `on note_controller`, `on poly_at`, `on rpn`, `on nrpn`, `on midi_in` and the note expression callbacks (`note-expression.md`).
+- `set_event_parent(<child-event-id>, <parent-event-id>)` [8.16+] — make notes played for a trigger note its children, so note expression addressed to the trigger reaches them. Not in `on init`. See `note-expression.md`.
 
 ## Changing events
 
@@ -62,15 +65,52 @@ Script slots and events:
 
 - `set_event_mark(<event-id>, <mark>)`, `delete_event_mark(<event-id>, <mark>)`, `get_event_mark(<event-id>, <mark>)` [6.5+]
 - `by_marks(<mark>)` — use as event-id. Combine marks with `.or.` or `+`.
-- Prefer marks + `by_marks()` over looping over stored event IDs (choke groups, per-group or per-channel changes, MPE): it iterates natively, orders of magnitude faster. Marks are bits, so a per-channel mark can be computed with `sh_left($MARK_1, <channel>)`. Choke fades: start at 10–20 ms and tune by ear.
+- Prefer marks + `by_marks()` over looping over stored event IDs (choke groups, per-group or per-channel changes, MPE): it iterates natively, orders of magnitude faster. Marks are bits, so a per-channel mark can be computed with `sh_left($MARK_1, <channel>)`. Choke fades: start at 10–20 ms and tune by ear. For 8.16+, per-note expression arrives per note in the note expression callbacks (`note-expression.md`).
 - `set_map_editor_event_color(<hex>)` [7.5+] — init only; Mapping Editor color of this slot's events.
 
 ## Sending MIDI (not in `on init`; use `on persistence_changed`)
 
 - `set_controller(<cc 0…127 | $VCC_PITCH_BEND | $VCC_MONO_AT>, <value>)` — CC/pressure 0…127, bend −8192…8191.
 - `set_poly_at(<note>, <0…127>)` [8.0+]
-- `set_note_controller(<ctrl>, <note>, <value>)` [8.0+] — ctrl 0…255 registered, 256…511 assignable, `$VNC_PITCH_BEND`.
+- `set_note_controller(<ctrl>, <note>, <value>)` [8.0+] — ctrl 0…255 registered, 256…511 assignable (controller ctrl − 256), `$VNC_PITCH_BEND` (the 8.16 docs number per-note pitch bend 512). From 8.16, a ctrl outside 0…512 or a note outside 0…127 logs a runtime warning and sends no event, and the old pseudo controller 513 no longer exists.
 - `set_rpn(<addr>, <value>)`, `set_nrpn(<addr>, <value>)` — 0…16383 (inter-script use only).
+- `send_note_{volume,pan,tuning,expression,brightness,timbre}(<event-id>, <value>)` [8.16+] — send a note expression to later slots. See `note-expression.md`.
+
+## High-resolution values (MIDI 2.0) [8.16+]
+
+Kontakt receives MIDI 2.0 channel voice messages with 32-bit controller values and 16-bit velocity. The integer built-ins keep MIDI 1.0 resolution; each has a real twin (`~` prefix) that carries the full resolution. Existing scripts keep working unchanged.
+
+| Variable | Integer twin | Range | Readable in |
+|---|---|---|---|
+| `~EVENT_VELOCITY` | `$EVENT_VELOCITY` | 0.0…1.0 (MIDI 1.0 velocity 1 = 1/128) | `on note`, `on release` |
+| `~CC_VALUE` | none | 0.0…1.0; pitch bend −1.0…1.0 | `on controller` |
+| `~POLY_AT_VALUE` | none | 0.0…1.0 | `on poly_at` |
+| `~RPN_VALUE` | `$RPN_VALUE` | 0.0…1.0 | `on rpn`, `on nrpn` |
+| `~NC_VALUE` | `$NC_VALUE` | 0.0…1.0; per-note pitch bend −1.0…1.0 | `on note_controller` |
+
+- Read-only, and readable only in the listed callbacks; anywhere else is a compile error. Declaring a variable with one of these names is also a compile error, even in existing scripts (names are case-sensitive; see `updates.md`).
+- After `wait()`, `~CC_VALUE` and `~POLY_AT_VALUE` still hold the value of the event that started the callback, while `%CC` and `%POLY_AT` may have changed. In `on release`, `~EVENT_VELOCITY` is the note-on velocity.
+- `%CC` and `%POLY_AT` have no real twin, and none is planned: read the full-resolution value in the callback.
+- MIDI 1.0 values convert exactly at minimum, centre and maximum: CC 0 / 64 / 127 = 0.0 / 0.5 / 1.0; pitch bend −8192 / 0 / 8191 = −1.0 / 0.0 / 1.0; velocity 1 / 64 / 127 = 1/128 / 0.5 / 1.0.
+- The host MIDI output is still MIDI 1.0, so script events reach the host at MIDI 1.0 resolution.
+
+Sending: the controller commands and `play_note()` also take a real value. The type of the value picks the form: an integer creates a MIDI 1.0 event, a real a MIDI 2.0 event. There is no implicit conversion, so `set_controller(1, 1)` and `set_controller(1, 1.0)` are different events.
+
+| Statement | Real value | Event created |
+|---|---|---|
+| `set_controller(<0…127>, <v>)` | 0.0…1.0 | MIDI 2.0 control change |
+| `set_controller($VCC_PITCH_BEND, <v>)` | −1.0…1.0 | MIDI 2.0 pitch bend |
+| `set_controller($VCC_MONO_AT, <v>)` | 0.0…1.0 | MIDI 2.0 channel pressure |
+| `set_poly_at(<note>, <v>)` | 0.0…1.0 | MIDI 2.0 poly pressure |
+| `set_rpn(<addr>, <v>)`, `set_nrpn(<addr>, <v>)` | 0.0…1.0 | registered / assignable controller |
+| `set_note_controller(<n>, <note>, <v>)` | 0.0…1.0 (n = 512: −1.0…1.0) | per-note controller / per-note pitch bend |
+| `play_note(<note>, <v>, <offset>, <duration>)` | 1/128…1.0 | MIDI 2.0 note-on |
+
+- An out-of-range real value in a `set_*` command logs a runtime warning and sends no event. `play_note()` warns and clamps the velocity.
+- The new note's 7-bit velocity still decides velocity matching and zone selection.
+- `play_note($EVENT_NOTE, ~EVENT_VELOCITY, 0, -1)` passes on the full 16-bit velocity of an incoming MIDI 2.0 note-on.
+- Events a script creates reach later slots, MIDI-mapped parameters and the modulators at full resolution.
+- Not available at high resolution: the last controller value (`%CC`), release velocity, `set_event_par($EVENT_PAR_VELOCITY, ...)` and `change_velo()`.
 
 ## Groups (index zero-based)
 

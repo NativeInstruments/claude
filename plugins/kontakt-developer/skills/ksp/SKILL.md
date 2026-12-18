@@ -1,6 +1,6 @@
 ---
 name: ksp
-description: Write KSP (Kontakt Script Processor) — Kontakt's instrument scripting language. Covers syntax, variables, callbacks, control flow, and all built-in commands, variables and constants (events, MIDI, UI widgets and control parameters, engine parameters, zones, groups, load/save, MIDI object, MIR, multi script). Use when writing, editing, reviewing or debugging KSP code — Script Editor scripts, `on init`/`on note` callbacks, `$CONTROL_PAR_*`/`$ENGINE_PAR_*` usage — when planning an update to a released Kontakt instrument, or when the user mentions KSP or Kontakt scripting. For Komplete UI (kscript) interfaces use the komplete-script skill instead.
+description: Write KSP (Kontakt Script Processor) — Kontakt's instrument scripting language. Covers syntax, variables, callbacks, control flow, and all built-in commands, variables and constants (events, MIDI, UI widgets and control parameters, engine parameters, zones, groups, load/save, MIDI object, MIR, multi script, MPE / MIDI 2.0 note expression and high-resolution values). Use when writing, editing, reviewing or debugging KSP code — Script Editor scripts, `on init`/`on note` callbacks, `$CONTROL_PAR_*`/`$ENGINE_PAR_*` usage — when planning an update to a released Kontakt instrument, or when the user mentions KSP or Kontakt scripting. For Komplete UI (kscript) interfaces use the komplete-script skill instead.
 ---
 
 # KSP (Kontakt Script Processor)
@@ -15,12 +15,13 @@ command, constant and argument order in the references below.
 | File | When to read |
 |---|---|
 | `references/language.md` | **Always.** Syntax, declarations, persistence, operators/math, control flow, functions, callbacks, arrays, timing/listener, async model, preprocessor, PGS, general built-ins. |
-| `references/events.md` | Note/event handling: `play_note`, `change_*`, event parameters and marks, sending MIDI, groups, Kontakt keyboard. |
+| `references/events.md` | Note/event handling: `play_note`, `change_*`, event parameters and marks, sending MIDI, MIDI 2.0 high-resolution values (`~CC_VALUE`, `~EVENT_VELOCITY`, real-value `set_controller`/`play_note`) [8.16+], groups, Kontakt keyboard. |
 | `references/ui.md` | Performance view: `ui_*` widgets, UI commands, `$CONTROL_PAR_*`, picture `.txt` format. |
 | `references/engine.md` | `set/get_engine_par`, all `$ENGINE_PAR_*` per module/effect, effect/filter/modulator type constants. |
 | `references/zones.md` | Zones, user zones, `$ZONE_PAR_*`, `$LOOP_PAR_*`, slices. |
 | `references/files-midi-mir.md` | `.nka` load/save, IR loading, folders, MIDI object (`mf_*`), MIR (`detect_*`), resource container layout. |
 | `references/multi-script.md` | Multi scripts (`on midi_in`, raw MIDI). |
+| `references/note-expression.md` | MPE / MIDI 2.0 per-note expression [8.16+]: `on note_{volume,pan,tuning,expression,brightness,timbre}`, `send_note_*`, `consume_event()`, MIDI 2.0 per-note controllers, child notes (`set_event_parent`, `children_of`, `descendants_of`) and inheritance, note events in Tool scripts. |
 | `references/runtime.md` | Execution model: callback interleaving at `wait()`, re-entrancy, cancelling long work, performance costs. Read for sequencers, long loops, heavy UI or engine updates, timing bugs. |
 | `references/updates.md` | **Before changing a released instrument's** declarations, persistent variables, widget ranges, menu items, automation IDs or widget order. |
 | `references/nks.md` | Komplete Kontrol / Maschine (NKS) integration: which widgets to automate, automation names and value strings, NKS2 parameter info and page navigation (`set_nks_nav_*`) [7.6+], NKS1 controller pages (`set_controller_pages`) [7.6+], Light Guide colors, key types and names. |

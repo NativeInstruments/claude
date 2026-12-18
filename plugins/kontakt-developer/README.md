@@ -56,8 +56,8 @@ The KSP (Kontakt Script Processor) language: syntax, variables, callbacks, contr
 the built-in commands, variables and constants, condensed from the official
 [KSP Reference Manual](https://docs.native-instruments.com/online-guides/ksp-manual/en/), plus runtime behaviour the manual leaves out (edge cases, execution model,
 performance). Topic references (events, UI, engine parameters, zones, files/MIDI/MIR,
-multi script, runtime, debugging, updating a released instrument, NKS2) load on demand. Commands
-and constants carry `[x.y+]` tags for the Kontakt version that added them.
+multi script, MPE / MIDI 2.0 note expression and high-resolution values, runtime, debugging,
+updating a released instrument, NKS2) load on demand. Commands and constants carry `[x.y+]` tags for the Kontakt version that added them.
 
 Triggers when you write, edit, review or debug KSP code, plan an update to a released
 instrument, or mention Kontakt scripting.
